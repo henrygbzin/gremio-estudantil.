@@ -237,3 +237,101 @@ nav a:hover{
     position: relative;
     z-index: 1;
 }
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    .logo h1 {
+        font-size: 14px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 55px 20px;
+        gap: 50px;
+    }
+
+    .hero-content span {
+        font-size: 12px;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-content a {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        width: 75%;
+    }
+
+    .hero-visual img {
+        max-width: 280px;
+    }
+
+    .destaque {
+        padding: 45px 20px;
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .noticias {
+        padding: 45px 20px;
+    }
+
+    .noticias h2 {
+        font-size: 27px;
+    }
+
+    .noticia {
+        padding: 20px;
+    }
+
+    .noticia h3 {
+        font-size: 20px;
+    }
+
+    .evento {
+        padding: 20px;
+    }
+
+    .participacao {
+        padding: 50px 20px;
+    }
+
+    .participacao h2 {
+        font-size: 28px;
+    }
+
+    .participacao p {
+        font-size: 15px;
+    }
+
+    .footer-content {
+        padding: 30px 15px;
+    }
+
+    .footer-content h2 {
+        font-size: 19px;
+    }
+}
