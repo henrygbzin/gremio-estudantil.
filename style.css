@@ -1,0 +1,239 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box ;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #100b18;
+    color: #ffff;
+}
+header{
+    background-color: #24113d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+}
+.logo h1{
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px ;
+    color: #ffff;
+}
+nav a {
+    color: #ffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600; 
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    align-items: center;
+}
+nav a:hover{
+    color: #bfa2db;
+    transition: 0.3s;
+}
+.hero {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #24113D, #100B18);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content span {
+    color: #BFA2DB;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+.hero-content h2{
+    font-size: 55px;
+    margin: 20px 0;
+    font-weight: 800;
+}
+.hero-content p{
+    font-size: 18px;
+    color: #d8cbe8;
+    margin-bottom: 30px;
+}
+.hero-content a {
+    display: inline-block;
+    background-color: #542583;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: #542583 0 0 15px;
+}
+.hero-content a:hover{
+    background-color: #BFA2DB;
+    color: #100B18;
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #542583;
+}
+.hero-content a{
+    transition: 0.3s ease;
+}
+.destaque{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 70px 8%;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: #24113d;
+    padding: 30px;
+    border: 1px solid #542583;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 220px;
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #542583;
+}
+
+.card h3{
+    color: #bfa2db;
+    margin-bottom: 15px;
+}
+.noticia h3{
+    margin: 15px;
+    font-size: 23px;
+}
+.noticia p{
+    color: #d8cbe8;
+    line-height: 1.6;
+}
+.noticia a{
+    display: inline-block;
+    margin-top: 20px;
+    color: #BFA2DB;
+    text-decoration: none;
+    font-weight: bold;
+}
+.noticias {
+    padding: 70px 8%;
+    background-color: #180D27;
+}
+
+.noticias h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.noticia {
+    background-color: #24113D;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 4px solid #BFA2DB;
+    max-width: 600px;
+}
+
+.noticia span {
+    color: #BFA2DB;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+.evento{
+    background-color: #24113D;
+    border: 1px solid #542583;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    transition: 0.3s;
+}
+.evento:hover{
+    border-color: #bfa2db;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #542583;
+}
+.evento h3{
+    margin: 15px 0;
+    font-size: 23px;
+}
+.evento p{
+    color: #d8cbe8;
+    line-height: 1.6;
+}
+.participacao{
+    padding: 70px 8%;
+    align-items: center;
+    background: linear-gradient(135deg, #24113D, #542583);
+}
+.participacao h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.participacao p{
+    color: #d8cbe8;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.participacao a{
+    display: inline-block;
+    background-color: #BFA2DB;
+    color: #100b18;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.participacao a:hover{
+    background-color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #BFA2DB;
+}
+.footer-content{
+    text-align: center;
+}
+.footer-content h2{
+    color: #BFA2DB;
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+.footer-content p{
+    color: #d8cbe8;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.hero-visual{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(100px);
+}
+.hero-visual::before{
+    content: "";
+    position: absolute;
+    inset: -35px -45px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #24113D, #542583, #100B18);
+    border: 1px solid #BFA2DB;
+    box-shadow: 0 0 35px rgba(191, 162, 219, 0.25);
+    transform: rotate(-5deg);
+}
+.hero-visual img{
+    width: 100%;
+    max-width: 420px;
+    object-fit: contain;
+    height: auto;
+    position: relative;
+    z-index: 1;
+}
