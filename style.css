@@ -237,27 +237,28 @@ nav a:hover{
     position: relative;
     z-index: 1;
 }
-/* =================================
+/* =====================================
    RESPONSIVIDADE - JUVENTUDE ELEITA
-================================= */
+===================================== */
 
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
 
     /* CONFIGURAÇÃO GERAL */
 
-    body {
+    html, body {
         width: 100%;
-        overflow-x: clip;
+        max-width: 100%;
+        overflow-x: hidden;
     }
 
     /* CABEÇALHO */
 
     header {
         width: 100%;
-        flex-direction: column;
-        align-items: center;
-        gap: 22px;
         padding: 22px 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
     }
 
     .logo h1 {
@@ -270,35 +271,40 @@ nav a:hover{
     }
 
     nav ul {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px 20px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px 5px;
+        justify-items: center;
     }
 
     nav li {
-        flex: 0 0 auto;
+        min-width: 0;
+        text-align: center;
     }
 
     nav a {
-        font-size: 13px;
+        font-size: 12px;
+        white-space: nowrap;
     }
 
-    /* APRESENTAÇÃO PRINCIPAL */
+    /* HERO */
 
     .hero {
         width: 100%;
         min-height: auto;
+        padding: 55px 20px;
+        display: flex;
         flex-direction: column;
         align-items: center;
-        text-align: center;
-        padding: 65px 20px;
         gap: 55px;
+        overflow: hidden;
     }
 
     .hero-content {
         width: 100%;
         max-width: 100%;
+        text-align: center;
     }
 
     .hero-content span {
@@ -306,8 +312,8 @@ nav a:hover{
     }
 
     .hero-content h2 {
-        font-size: 36px;
-        line-height: 1.15;
+        font-size: 34px;
+        line-height: 1.2;
         margin: 20px 0;
     }
 
@@ -317,35 +323,36 @@ nav a:hover{
     }
 
     .hero-content a {
-        padding: 14px 20px;
         font-size: 14px;
+        padding: 13px 20px;
     }
 
-    /* IMAGEM DA LOGO */
+    /* IMAGEM */
 
     .hero-visual {
-        width: 100%;
-        max-width: 300px;
+        width: 85%;
+        max-width: 280px;
         min-width: 0;
-        transform: none;
         margin: 0 auto;
+        transform: none;
     }
 
     .hero-visual img {
         display: block;
         width: 100%;
-        max-width: 280px;
+        max-width: 100%;
         height: auto;
     }
 
     .hero-visual::before {
-        inset: -20px -15px;
+        inset: -15px -15px;
     }
 
     /* CARDS */
 
     .destaque {
         width: 100%;
+        display: flex;
         flex-direction: column;
         padding: 45px 20px;
         gap: 20px;
@@ -367,7 +374,7 @@ nav a:hover{
 
     .noticias h2 {
         font-size: 27px;
-        margin-bottom: 25px;
+        text-align: center;
     }
 
     .noticia {
@@ -391,6 +398,7 @@ nav a:hover{
     .agenda h2 {
         font-size: 27px;
         margin-bottom: 25px;
+        text-align: center;
     }
 
     .evento {
@@ -418,9 +426,14 @@ nav a:hover{
 
     /* RODAPÉ */
 
+    footer {
+        width: 100%;
+    }
+
     .footer-content {
         width: 100%;
         padding: 35px 20px;
+        text-align: center;
     }
 
     .footer-content h2 {
