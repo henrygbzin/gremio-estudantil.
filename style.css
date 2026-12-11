@@ -237,28 +237,52 @@ nav a:hover{
     position: relative;
     z-index: 1;
 }
+/* RESPONSIVIDADE - CELULARES */
 @media (max-width: 600px) {
 
+    body {
+        overflow-x: hidden;
+    }
+
+    /* CABEÇALHO */
     header {
+        flex-direction: column;
+        gap: 20px;
         padding: 20px 15px;
     }
 
     .logo h1 {
-        font-size: 14px;
+        font-size: 16px;
+    }
+
+    nav {
+        width: 100%;
     }
 
     nav ul {
-        gap: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 18px;
     }
 
     nav a {
         font-size: 13px;
     }
 
+    /* HERO */
     .hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
         min-height: auto;
-        padding: 55px 20px;
-        gap: 50px;
+        padding: 60px 20px;
+        gap: 55px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
     }
 
     .hero-content span {
@@ -266,57 +290,78 @@ nav a:hover{
     }
 
     .hero-content h2 {
-        font-size: 34px;
+        font-size: clamp(30px, 8vw, 38px);
+        line-height: 1.15;
     }
 
     .hero-content p {
         font-size: 16px;
+        line-height: 1.5;
     }
 
     .hero-content a {
-        padding: 12px 20px;
         font-size: 14px;
+        padding: 13px 20px;
     }
 
     .hero-visual {
-        width: 75%;
+        width: 85%;
+        max-width: 320px;
+        transform: none;
     }
 
     .hero-visual img {
+        width: 100%;
         max-width: 280px;
     }
 
+    .hero-visual::before {
+        inset: -20px -15px;
+    }
+
+    /* CARDS */
     .destaque {
-        padding: 45px 20px;
         flex-direction: column;
+        padding: 45px 20px;
+        gap: 20px;
     }
 
     .card {
         width: 100%;
+        min-width: 0;
+        flex: none;
     }
 
+    /* NOTÍCIAS */
     .noticias {
         padding: 45px 20px;
     }
 
     .noticias h2 {
         font-size: 27px;
+        text-align: center;
     }
 
     .noticia {
+        width: 100%;
         padding: 20px;
     }
 
     .noticia h3 {
         font-size: 20px;
+        margin: 12px 0;
     }
 
+    /* EVENTOS */
     .evento {
+        width: 100%;
         padding: 20px;
     }
 
+    /* PARTICIPAÇÃO */
     .participacao {
         padding: 50px 20px;
+        text-align: center;
     }
 
     .participacao h2 {
@@ -325,8 +370,10 @@ nav a:hover{
 
     .participacao p {
         font-size: 15px;
+        line-height: 1.5;
     }
 
+    /* RODAPÉ */
     .footer-content {
         padding: 30px 15px;
     }
