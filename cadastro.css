@@ -58,3 +58,8 @@ main{
    display: block;
    margin: 0 auto; 
 }
+.login-container form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
