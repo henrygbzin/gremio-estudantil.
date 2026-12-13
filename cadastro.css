@@ -28,7 +28,7 @@ main{
     height: 110px;
     object-fit: contain;
 }
-.login-info{
+.login-info h1{
     font-size: 42px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -39,5 +39,7 @@ main{
     font-weight: 400;
 }
 .login-info p{
-    
+    color: rgb(255, 255, 255, 0.7) ;
+    line-height: 1.6 ;
+    font-size: 16px;
 }
