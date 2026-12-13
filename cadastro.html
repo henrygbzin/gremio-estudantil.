@@ -7,28 +7,53 @@
     <link rel="stylesheet" href="cadastro.css">
 </head>
 <body>
+
     <main>
-        <div class="login-info">
-            <img src="Emblema Neon Juventude Eleita.png" alt="">
-            <span>GRÊMIO ESTUDANTIL</span>
-            <h1>JUVENTUDE ELEITA</h1>
-            <h2>Mais voz, mais ideias, mais Participação!</h2>
-            <p>Um movimento criado por estudantes, para estudantes.</p>
-        </div>
 
-        <div class="login-container">
-            <img src="Emblema Neon Juventude Eleita.png" alt="">
+        <section class="login-info">
 
-            <h2>Faça parte do nosso movimento!</h2>
+            <div class="brand">
+                <img src="Emblema Neon Juventude Eleita.png" alt="Logo Juventude Eleita">
+
+                <div class="brand-text">
+                    <span>GRÊMIO ESTUDANTIL</span>
+                    <h1>JUVENTUDE <strong>ELEITA</strong></h1>
+                </div>
+            </div>
+
+            <h2>
+                Mais voz, mais ideias,
+                <span>mais participação!</span>
+            </h2>
+
+            <p>
+                Um movimento criado por estudantes,
+                para estudantes. Juntos, construímos
+                uma escola ainda melhor!
+            </p>
+
+        </section>
+
+        <section class="login-container">
+
+            <img src="Emblema Neon Juventude Eleita.png" alt="Logo Juventude Eleita">
+
+            <h2>Faça parte do nosso <span>movimento!</span></h2>
+
             <p>Acesse sua conta ou cadastre-se para continuar!</p>
 
             <div class="login-options">
-                <button type="button" class="active" data-mode="login">Entrar</button>
-                <button type="button" data-mode="register">Cadastrar</button>
+                <button type="button" class="active" data-mode="login">
+                    Entrar
+                </button>
+
+                <button type="button" data-mode="register">
+                    Cadastrar
+                </button>
             </div>
 
-            <!-- FORMULÁRIO DE ENTRADA -->
             <form id="login-form" class="auth-form">
+
                 <div class="form-group">
                     <label for="login-email">NOME OU E-MAIL:</label>
                     <input type="text" id="login-email" placeholder="Digite seu nome ou e-mail">
@@ -48,10 +73,11 @@
                 <button type="button" class="google-button">
                     Continuar com Google
                 </button>
+
             </form>
 
-            <!-- FORMULÁRIO DE CADASTRO -->
             <form id="register-form" class="auth-form" hidden>
+
                 <div class="form-group">
                     <label for="nome">NOME COMPLETO:</label>
                     <input type="text" id="nome" placeholder="Digite seu nome completo">
@@ -81,12 +107,18 @@
                 <button type="button" class="google-button">
                     Continuar com Google
                 </button>
+
             </form>
-        </div>
+
+        </section>
+
     </main>
 
     <footer>
+        <span>© 2026 — Juventude Eleita. Todos os direitos reservados.</span>
     </footer>
-    <script src="cadastro.js"></script>
+
+    <script src="cadasto.js"></script>
+
 </body>
 </html>
