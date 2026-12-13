@@ -3,12 +3,14 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body{
     background-color: #100b18;
     color: #ffff;
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
 }
+
 main{
     display: flex;
     align-items: center;
@@ -17,101 +19,183 @@ main{
     padding: 40px;
     gap: 50px;
 }
+
 .login-info{
     width: 50%;
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
+
 .login-info img{
     width: 110px;
     height: 110px;
     object-fit: contain;
 }
+
 .login-info h1{
     font-size: 42px;
     font-weight: 800;
     letter-spacing: 2px;
 }
-.login-info h2 {
+
+.login-info h2{
     font-size: 22px;
     color: #BFA2DB;
     font-weight: 400;
 }
+
 .login-info p{
-    color: rgb(255, 255, 255, 0.7) ;
-    line-height: 1.6 ;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
     font-size: 16px;
 }
+
 .login-container{
     width: 420px;
-    background-color:#1b1028 ;
+    background-color: #1b1028;
     border: 1px solid #542583;
     border-radius: 20px;
     box-shadow: 0 0 25px rgba(84, 37, 131, 0.25);
     padding: 35px;
 }
-.login-container img{
-   width: 90px;
-   height: 90px;
-   object-fit: contain;
-   display: block;
-   margin: 0 auto; 
+
+.login-container > img{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
 }
-.login-container form{
+
+.login-container h2{
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.login-container p{
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.login-options{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 100%;
+    display: flex;
+    border: 1px solid #542583;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.login-options button{
+    width: 50%;
+    background-color: transparent;
+    color: #BFA2DB;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.login-options button.active{
+    background-color: #7037a5;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(112, 55, 165, 0.4);
+}
+
+.login-options button:hover{
+    background-color: #8050B5;
+    color: #ffffff;
+}
+
+.auth-form{
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
+
+.auth-form[hidden]{
+    display: none !important;
+}
+
 .form-group{
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
+
 .form-group label{
     font-size: 13px;
     font-weight: 600;
     letter-spacing: 1px;
+    color: #BFA2DB;
 }
+
 .form-group input{
-    border: none;
+    border: 1px solid #542583;
     color: #BFA2DB;
     border-radius: 12px;
     width: 100%;
     padding: 12px;
-    background-color:#100b18 ;
-    border: 1px solid #542583;
+    background-color: #100b18;
     transition: 0.5s;
 }
+
 .form-group input:focus{
-    border: 1px solid rgba(112, 55, 165, 0.4);
+    outline: none;
+    border: 1px solid rgba(112, 55, 165, 0.7);
     box-shadow: 0 0 15px rgba(112, 55, 165, 0.4);
 }
+
 button{
     border: none;
     background-color: #542583;
     color: #ffff;
     border-radius: 12px;
     padding: 12px;
+    cursor: pointer;
     transition: 0.5s;
 }
-button:hover{
-    background-color: #7037a5;
-    box-shadow: 0 0 15px rgba(112, 55, 165, 0.4) ;
+
+.auth-form > button[type="submit"]{
+    background-color: #542583;
 }
-.login-container h2{
-    font-size: 24px;
-    margin-bottom: 15px;
+
+.auth-form > button[type="submit"]:hover{
+    background-color: #8050B5;
+    box-shadow: 0 0 18px rgba(112, 55, 165, 0.6);
+    transform: translateY(-3px);
 }
-.login-container p{
-    font-size: 14px;
-    color: rgba(255, 255, 255, 0.7);
-}
-.login-options{
-    margin-top: 15px;
-    margin-bottom: 15px;
-    width: 48%;
-    gap: 12px;
+
+.divider{
     display: flex;
-    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #BFA2DB;
+    font-size: 13px;
+}
+
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #542583;
+}
+
+.google-button{
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #BFA2DB;
+    border-radius: 12px;
+    padding: 12px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.google-button:hover{
+    background-color: #24113D;
+    box-shadow: 0 0 15px rgba(112, 55, 165, 0.4);
+    transform: translateY(-3px);
 }
