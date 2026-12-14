@@ -1,107 +1,458 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="pt-BR">
 
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#090313">
+
+    <title>JUVENTUDE ELEITA | Grêmio Estudantil</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
     <header class="header">
-        <div class="logo"><h1>JUVENTUDE ELEITA</h1></div>
-        <nav>
+
+        <div class="header-decoration"></div>
+
+        <a href="index.html" class="logo">
+            <img src="Emblema JE Neon com Coroa.png" alt="Símbolo Juventude Eleita">
+
+            <h1>JUVENTUDE <span>ELEITA</span></h1>
+        </a>
+
+        <div class="header-divider"></div>
+
+        <nav class="navigation" aria-label="Navegação principal">
+
             <ul>
-            <li><a href="">Início</a></li>
 
-            <li><a href="">O Grêmio</a></li>
+                <li>
+                    <a href="index.html" class="active">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m3 10 9-7 9 7"/>
+                            <path d="M5 9v12h14V9"/>
+                            <path d="M9 21v-7h6v7"/>
+                        </svg>
+                        Início
+                    </a>
+                </li>
 
-            <li><a href="">Diretoria</a></li>
-            
-            <li><a href="">Projetos</a></li>
-            
-            <li><a href="">Notícias</a></li>
-            
-            <li><a href="">Agenda</a></li>
-            
-            <li><a href="">Galeria</a></li>
-            
-            <li><a href="">Transparência</a></li>
-            
-            <li><a href="">Contato</a></li>
+                <li>
+                    <a href="gremio.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                        O Grêmio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="diretoria.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="7" r="4"/>
+                            <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
+                        </svg>
+                        Diretoria
+                    </a>
+                </li>
+
+                <li>
+                    <a href="projetos.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 18h6"/>
+                            <path d="M10 22h4"/>
+                            <path d="M15.09 14a6 6 0 1 0-6.18 0c.66.43 1.09 1.12 1.09 1.9h4c0-.78.43-1.47 1.09-1.9Z"/>
+                        </svg>
+                        Projetos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="noticias.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="16" rx="2"/>
+                            <path d="M7 8h10M7 12h10M7 16h6"/>
+                        </svg>
+                        Notícias
+                    </a>
+                </li>
+
+                <li>
+                    <a href="agenda.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="5" width="18" height="16" rx="2"/>
+                            <path d="M16 3v4M8 3v4M3 11h18"/>
+                        </svg>
+                        Agenda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="galeria.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <path d="m21 15-5-5L5 21"/>
+                        </svg>
+                        Galeria
+                    </a>
+                </li>
+
+                <li>
+                    <a href="transparencia.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+                            <path d="m9 12 2 2 4-4"/>
+                        </svg>
+                        Transparência
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contato.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 6 9-6"/>
+                        </svg>
+                        Contato
+                    </a>
+                </li>
+
             </ul>
+
         </nav>
+
+        <div class="profile-divider"></div>
+
+        <a href="perfil.html" class="profile-link" aria-label="Meu perfil">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
+            </svg>
+        </a>
+
     </header>
+
+
     <main>
+
         <section class="hero">
+
+            <div class="hero-background"></div>
+
             <div class="hero-content">
-                <span>GRÊMIO ESTUDANTIL</span>
 
-                <h2>JUVENTUDE ELEITA</h2>
-                
-                <p>Mais voz, Mais ideias, Mais participação!</p>
+                <div class="hero-label">
+                    <span class="slashes">///</span>
+                    <span>GRÊMIO ESTUDANTIL</span>
+                </div>
 
-                <a href="cadastro.html">Conheça nossos projetos</a>
+                <h2>
+                    JUVENTUDE
+                    <span>ELEITA</span>
+                </h2>
+
+                <p>
+                    Mais voz, Mais ideias, Mais
+                    <strong>participação!</strong>
+                </p>
+
+                <a href="projetos.html" class="hero-button">
+                    Conheça nossos projetos
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14"/>
+                        <path d="m12 5 7 7-7 7"/>
+                    </svg>
+                </a>
+
             </div>
+
+
             <div class="hero-visual">
-                <img src="Emblema Neon Juventude Eleita.png" alt="Logo Juventude Eleita">
+
+                <div class="visual-glow"></div>
+
+                <img src="Emblema Neon Juventude Eleita.png" alt="Emblema Juventude Eleita">
+
             </div>
-            </section>
-            <section class="destaque">
-                <div class="card">
+
+
+            <div class="hero-slogan">
+                <span>JUNTOS</span>
+                <span>POR UMA</span>
+                <span>ESCOLA</span>
+                <span>MELHOR!</span>
+                <div></div>
+            </div>
+
+            <div class="hero-decoration hero-decoration-left"></div>
+            <div class="hero-decoration hero-decoration-right"></div>
+
+        </section>
+
+
+        <section class="destaque">
+
+            <a href="projetos.html" class="card">
+
+                <div class="card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="17" rx="2"/>
+                        <path d="M16 2v4M8 2v4M3 10h18"/>
+                        <path d="M8 14h2M14 14h2M8 18h2"/>
+                    </svg>
+                </div>
+
+                <div class="card-content">
                     <h3>Projetos</h3>
                     <p>Iniciativas que fazem a diferença.</p>
+                    <span>Saiba mais <b>→</b></span>
                 </div>
 
-                <div class="card">
+                <div class="card-stripes"></div>
+
+            </a>
+
+
+            <a href="contato.html" class="card">
+
+                <div class="card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+
+                <div class="card-content">
                     <h3>Participação</h3>
                     <p>Sua voz também constrói nosso futuro.</p>
+                    <span>Saiba mais <b>→</b></span>
                 </div>
-                
-                <div class="card">
+
+                <div class="card-stripes"></div>
+
+            </a>
+
+
+            <a href="gremio.html" class="card">
+
+                <div class="card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 21h8M12 17v4"/>
+                        <path d="M7 4H4v2a5 5 0 0 0 5 5"/>
+                        <path d="M17 4h3v2a5 5 0 0 1-5 5"/>
+                        <path d="M7 3h10v8a5 5 0 0 1-10 0V3Z"/>
+                        <path d="m12 5 1.2 2.4 2.8.4-2 2 .5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-2 2.8-.4L12 5Z"/>
+                    </svg>
+                </div>
+
+                <div class="card-content">
                     <h3>Conquistas</h3>
                     <p>Juntos, alcançamos muito mais!</p>
-                </div>         
+                    <span>Saiba mais <b>→</b></span>
+                </div>
+
+                <div class="card-stripes"></div>
+
+            </a>
+
         </section>
-    <section class="noticias">
-    <h2>Últimas Notícias</h2>
 
-    <article class="noticia">
-        <span>Eventos</span>
-        <h3>Semana de Integração</h3>
-        <p>Confira as novidades e atividades do Grêmio.</p>
-        <a href="#">Ler mais</a>
-    </article>
 
-         </section>
+        <section class="content-grid">
 
-    <section class="agenda">
-    <h2>Próximos Eventos</h2>
+            <section class="noticias">
 
-    <div class="evento">
-        <span>AGENDA</span>
-        <h3>Reunião do Grêmio</h3>
-        <p>Acompanhe nossas próximas atividades.</p>
-    </div>
+                <div class="section-heading">
 
-         </section>
-    <section class="participacao">
-    <h2>Sua voz transforma!</h2>
+                    <h2>
+                        <span>///</span>
+                        ÚLTIMAS NOTÍCIAS
+                    </h2>
 
-    <p>Participe, dê ideias e ajude a construir uma escola melhor.</p>
+                    <a href="noticias.html">
+                        Ver todas as notícias
+                        <span>→</span>
+                    </a>
 
-    <a href="#">Conheça a diretoria</a>
-         </section>
+                </div>
+
+
+                <article class="noticia">
+
+                    <div class="noticia-image">
+                        <img src="fachada-ceep.jpg" alt="Fachada do CEEP">
+                    </div>
+
+                    <div class="noticia-content">
+
+                        <span class="noticia-tag">Eventos</span>
+
+                        <h3>Semana de Integração</h3>
+
+                        <p>Confira as novidades e atividades do Grêmio.</p>
+
+                        <a href="noticias.html" class="noticia-date">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                                <path d="M16 2v4M8 2v4M3 10h18"/>
+                            </svg>
+
+                            14/12/2026
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <section class="agenda">
+
+                <div class="section-heading">
+
+                    <h2>
+                        <span>///</span>
+                        PRÓXIMOS EVENTOS
+                    </h2>
+
+                    <a href="agenda.html">
+                        Ver agenda completa
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <article class="evento">
+
+                    <div class="evento-date">
+                        <span>DEZ</span>
+                        <strong>18</strong>
+                    </div>
+
+                    <div class="evento-divider"></div>
+
+                    <div class="evento-content">
+
+                        <h3>Reunião do Grêmio</h3>
+
+                        <p>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path d="M12 7v5l3 2"/>
+                            </svg>
+
+                            14h – Auditório do CEEP
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </section>
+
+
+        <section class="participacao">
+
+            <div class="participacao-icon">
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h2l4 3v-3h4a3 3 0 0 0 3-3"/>
+                    <path d="M22 7V3l-4 4"/>
+                    <path d="M18 7h4"/>
+                    <path d="M18 11h4"/>
+                </svg>
+
+            </div>
+
+
+            <div class="participacao-content">
+
+                <h2>Sua voz transforma!</h2>
+
+                <p>Participe, dê ideias e ajude a construir uma escola melhor.</p>
+
+            </div>
+
+
+            <a href="diretoria.html" class="participacao-button">
+                Conheça a diretoria
+                <span>→</span>
+            </a>
+
+        </section>
 
     </main>
-    <footer>
-         <div class="footer-content">
-        <h2>JUVENTUDE ELEITA</h2>
 
-        <p>Mais voz. Mais ideias. Mais participação.</p>
 
-        <p>&copy; 2026 — Grêmio Estudantil. Todos os direitos reservados.</p>
-         </div>
+    <footer class="footer">
+
+        <div class="footer-social">
+
+            <a href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="18" cy="6" r="1"/>
+                </svg>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="5" width="20" height="14" rx="4"/>
+                    <path d="m10 9 5 3-5 3V9Z"/>
+                </svg>
+            </a>
+
+            <a href="#" aria-label="Discord">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 7a15 15 0 0 1 10 0l2 11a15 15 0 0 1-5 2l-1-2"/>
+                    <path d="M5 18 7 7a15 15 0 0 1 10 0l2 11"/>
+                    <path d="M8 16c2 1 6 1 8 0"/>
+                    <circle cx="9" cy="12" r="1"/>
+                    <circle cx="15" cy="12" r="1"/>
+                </svg>
+            </a>
+
+        </div>
+
+
+        <div class="footer-content">
+
+            <p>
+                <strong>JUVENTUDE ELEITA</strong>
+                <span>|</span>
+                Mais voz, Mais ideias, Mais participação.
+            </p>
+
+            <small>
+                © 2026 — Grêmio Estudantil. Todos os direitos reservados.
+            </small>
+
+        </div>
+
+
+        <div class="footer-decoration"></div>
+
     </footer>
+
 </body>
 </html>
